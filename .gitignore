@@ -1,0 +1,23 @@
+# Clés et secrets
+.env
+
+# Environnements locaux
+.venv/
+__pycache__/
+*.pyc
+
+# Données réelles / confidentielles
+private_data/
+real_data/
+
+# Sorties pouvant contenir du texte réel
+outputs/
+
+# Mémoire locale réelle pouvant contenir des extraits de transcription
+data/correction_memory.jsonl
+
+# Journaux
+*.log
+
+# Local glossary can contain project-specific terms
+data/glossaire.json
